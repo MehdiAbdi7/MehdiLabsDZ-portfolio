@@ -47,7 +47,7 @@ export const stats: Stat[] = [
 ];
 
 export const lookingFor = [
-  "First full stack role",
-  "Agency, Algiers or remote",
-  "Available now",
+  "A developer role inside a store or business",
+  "Shop, back-office and day-to-day operations",
+  "Algiers, available now",
 ];

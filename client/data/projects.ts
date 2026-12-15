@@ -35,6 +35,37 @@ export const statusLabels: Record<Status, string> = {
 
 export const projects: Project[] = [
   {
+    id: "dropzone",
+    title: "DropZone",
+    summary:
+      "Online shop and store back-office for a computer and smartphone retailer in Algiers: catalogue, orders, cash register, stock and repair workshop, usable on a phone even without a network.",
+    detail:
+      "A full shop and the back-office that runs the store behind it, on PostgreSQL with Prisma. The shop sells new and used phones, laptops and tablets: each used device is described part by part (grade, battery, replaced parts, defects drawn on a diagram), and orders go out by delivery to 69 wilayas or by reservation. The back-office covers the cash register, counter sales, trade-ins and exchanges, deliveries, a repair workshop with its parts stock, printable invoices and slips, and profit figures. Five roles (manager, store manager, order manager, seller, technician) are enforced by the server, and purchase prices stay behind a code. The back-office keeps working offline: sales are stored on the phone and sent once the network is back, without duplicates. Customer accounts are confirmed by an email code sent through the Gmail API. More than 3,000 automated tests run in continuous integration, and a production setup with Docker Compose and Caddy is ready for a VPS in Algeria. I design and build it with AI tools, and I am preparing it for the store's own use.",
+    highlights: [
+      "Shop and store back-office, with five roles enforced by the server",
+      "Sales keep working offline and sync without duplicates",
+      "More than 3,000 automated tests, CI and a Docker production setup",
+    ],
+    stack: [
+      "Next.js 16",
+      "TypeScript",
+      "Express 5",
+      "PostgreSQL",
+      "Prisma",
+      "Zod",
+      "Tailwind CSS",
+      "Docker Compose",
+      "GitHub Actions",
+    ],
+    category: "Full Stack",
+    status: "wip",
+    image: "/project-dropzone.webp",
+    imageAlt: "DropZone home page in dark mode, with a laptop and smartphones on a neon pedestal",
+    github: "https://github.com/MehdiAbdi7/dropzone",
+    demo: "https://dropzone-eight.vercel.app",
+    featured: true,
+  },
+  {
     id: "niwa-food",
     title: "Niwa Food",
     summary:
@@ -117,7 +148,7 @@ export const projects: Project[] = [
     status: "wip",
     image: "/hero-mbfood.webp",
     imageAlt: "MB Food home page with the restaurant menu",
-    featured: true,
+    featured: false,
   },
   {
     id: "portfolio",

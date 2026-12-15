@@ -7,7 +7,7 @@ import SectionLabel from "@/components/SectionLabel";
 export const metadata: Metadata = {
   title: "About | Mehdi Abdi",
   description:
-    "From sales and site management to full stack development. The path of Mehdi Abdi, MERN developer in Algiers.",
+    "From sales and site management to full stack development. The path of Mehdi Abdi, full stack developer in Algiers, building a shop and back-office for a real store.",
 };
 
 const timeline = [
@@ -33,14 +33,19 @@ const timeline = [
   },
   {
     period: "2026",
-    title: "New projects and the search for a first role",
-    body: "Full rebuild in Next.js and TypeScript of the Home Connect Algérie site, three years after its first HTML version. Work on MB Food, a version of Niwa Food for a street food restaurant. Today I am looking for my first developer role, ideally in an agency, to work on many projects and grow with a team.",
+    title: "New projects, then DropZone",
+    body: "Full rebuild in Next.js and TypeScript of the Home Connect Algérie site, three years after its first HTML version, and MB Food, a version of Niwa Food for a street food restaurant.",
+  },
+  {
+    period: "Late 2026",
+    title: "DropZone, a shop and its back-office",
+    body: "My biggest project: the online shop and the back-office of a computer and smartphone store in Algiers, on PostgreSQL. Cash register, counter sales, trade-ins, deliveries, repair workshop, five user roles, offline sales, more than 3,000 automated tests. I build it with AI tools, I direct it and I am learning to explain every part of it. Today I want to bring it to the store and join it as its developer.",
   },
 ];
 
 const facts = [
   { label: "Education", value: "Bachelor's degree in management, then GoMyCode" },
-  { label: "Status", value: "Looking for a first role, available now" },
+  { label: "Status", value: "Building DropZone, looking to join a store as its developer" },
   {
     label: "Languages",
     value: "Arabic (native), French (fluent), English (intermediate)",
@@ -72,8 +77,9 @@ export default function AboutPage() {
                 ready. Problems that software solves.
               </p>
               <p>
-                Today I build with the MERN stack and TypeScript, and I am
-                looking for the team where I can start my career. What I bring
+                Today I build with TypeScript, Next.js, Node.js and PostgreSQL, and
+                I want to be the developer of a business I can see running.
+                What I bring
                 is not only code. I can talk to a client without jargon, I ask
                 the right questions before starting, and I am used to being
                 responsible for a delivery.

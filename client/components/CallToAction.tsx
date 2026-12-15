@@ -10,8 +10,9 @@ export default function CallToAction() {
             Looking for someone who builds, not only someone who codes.
           </h2>
           <p className="mt-3 text-[16px] text-soft">
-            I am looking for my first role in a team, in Algiers or remote.
-            Write to me to set up an interview, I reply within 24 hours.
+            I want to join a business as its developer, to run and grow its
+            shop and back-office. Write to me to set up a call, I reply within
+            24 hours.
           </p>
         </div>
         <Link href="/contact" className="btn btn-primary shrink-0 px-7 py-4">
