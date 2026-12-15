@@ -20,8 +20,8 @@ export default function ContactBand() {
             Hiring a developer?
           </h2>
           <p className="mt-4 max-w-[38ch] text-[16px] text-soft">
-            I am looking for my first full stack role, in Algiers or remote.
-            Write to me, I reply within 24 hours.
+            I am looking for a store or business that needs its own developer,
+            in Algiers. Write to me, I reply within 24 hours.
           </p>
           <Link href="/contact" className="btn btn-primary mt-7">
             Get in touch

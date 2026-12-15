@@ -35,7 +35,7 @@ export default function Hero() {
         <div className="min-w-0">
           <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1.5 text-[13px] text-soft">
             <span aria-hidden="true" className="dot dot-live" />
-            Open to a first role
+            Building DropZone, a shop and store back-office
           </p>
 
           <SectionLabel className="mt-7">
@@ -58,7 +58,7 @@ export default function Hero() {
           />
 
           <p className="mt-6 max-w-[54ch] text-[17px] text-soft">
-            Ordering, menus, kitchen screens, delivery. I build the whole
+            Shop, cash register, stock, orders, delivery. I build the whole
             chain: the data model, the API, and the screen the team uses every
             day. Before writing code, I spent six years selling and delivering
             projects on site.

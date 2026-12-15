@@ -32,8 +32,9 @@ export default function AboutStats() {
             Sales agent, then technical director: client briefs, quotes, teams
             on site. I moved to web development to solve the problems I kept
             seeing, like orders on paper and stock kept from memory. Today I
-            build with the MERN stack and TypeScript, and I am looking for my
-            first team.
+            build DropZone, a shop and store back-office, with TypeScript,
+            Next.js and PostgreSQL, and I want to be the developer of a real
+            store.
           </p>
           <Link href="/about" className="btn btn-ghost mt-8">
             More about me

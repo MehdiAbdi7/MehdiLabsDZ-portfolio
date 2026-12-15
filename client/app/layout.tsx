@@ -25,21 +25,21 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Mehdi Abdi | Full stack developer, Algiers",
   description:
-    "I build the apps that run a business: ordering, menus, staff back-office, real-time tracking. MERN stack with TypeScript, based in Algiers.",
+    "I build the apps that run a business: online shop, store back-office, cash register, stock and orders. TypeScript, Next.js, Node.js and PostgreSQL, based in Algiers.",
   keywords: [
     "full stack developer Algiers",
     "web developer Algeria",
-    "MERN",
+    "PostgreSQL",
     "Next.js",
     "TypeScript",
     "Node.js",
-    "MongoDB",
-    "restaurant ordering app",
+    "Prisma",
+    "e-commerce back-office",
   ],
   openGraph: {
     title: "Mehdi Abdi | Full stack developer, Algiers",
     description:
-      "Web apps built for real use: ordering, menus, back-office, real time.",
+      "Web apps built for real use: online shop, store back-office, orders, offline sales.",
     url: SITE_URL,
     siteName: "Mehdi Abdi",
     locale: "en_US",

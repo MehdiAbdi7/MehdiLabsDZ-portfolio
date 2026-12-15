@@ -26,18 +26,18 @@ export interface Skill {
 }
 
 export const skills: Skill[] = [
-  { name: "TypeScript", icon: "typescript", proof: "All 4 projects" },
-  { name: "React", icon: "react", proof: "All 4 projects" },
+  { name: "TypeScript", icon: "typescript", proof: "All 5 projects" },
+  { name: "React", icon: "react", proof: "All 5 projects" },
   {
     name: "Next.js (App Router)",
     icon: "nextjs",
-    proof: "All 4 projects, including this site",
+    proof: "All 5 projects, including this site",
   },
   {
     name: "Node.js and Express",
     icon: "node",
-    proof: "Niwa Food API, MB Food API, this site's contact API",
-    projectId: "niwa-food",
+    proof: "DropZone API, Niwa Food API, MB Food API, this site's contact API",
+    projectId: "dropzone",
   },
   {
     name: "MongoDB and Mongoose",
@@ -54,32 +54,32 @@ export const skills: Skill[] = [
   {
     name: "Redux Toolkit and RTK Query",
     icon: "redux",
-    proof: "Redux Toolkit in all 4 projects, RTK Query in Niwa Food",
+    proof: "Redux Toolkit in Niwa Food, HCA ELEC and this site, RTK Query in Niwa Food",
     projectId: "niwa-food",
   },
   {
     name: "Zod",
     icon: "zod",
-    proof: "Server validation in Niwa Food, order form in HCA ELEC",
+    proof: "Server validation in DropZone and Niwa Food, order form in HCA ELEC",
     projectId: "hca-elec",
   },
-  { name: "Tailwind CSS", icon: "tailwind", proof: "All 4 projects" },
+  { name: "Tailwind CSS", icon: "tailwind", proof: "All 5 projects" },
   {
     name: "Git and GitHub",
     icon: "git",
-    proof: "Feature branches and pull requests on this site",
-    projectId: "portfolio",
+    proof: "Feature branches, pull requests and CI (GitHub Actions) on DropZone",
+    projectId: "dropzone",
   },
   {
     name: "PostgreSQL",
     icon: "postgresql",
-    proof: "Not used in a project yet",
-    learning: true,
+    proof: "DropZone: Prisma, migrations, transactions, hosted on Neon",
+    projectId: "dropzone",
   },
   {
     name: "Docker",
     icon: "docker",
-    proof: "Not used in a project yet",
-    learning: true,
+    proof: "DropZone: Compose and Caddy production setup, ready for a VPS",
+    projectId: "dropzone",
   },
 ];
